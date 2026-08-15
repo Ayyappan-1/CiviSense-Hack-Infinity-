@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "tfidf_fitted_on": "TRAIN_ONLY",
+  "ngram_range": [
+    1,
+    2
+  ],
+  "min_df": 1,
+  "sublinear_tf": true,
+  "train_samples": 5799,
+  "validation_samples": 1175,
+  "test_samples": 1178,
+  "tfidf_features": 2467,
+  "exact_cross_split_leakage": false,
+  "test_used_for_tfidf_fit": false
+}

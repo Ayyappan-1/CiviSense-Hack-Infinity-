@@ -1,0 +1,36 @@
+{
+    "test_accuracy": 1.0,
+    "test_macro_f1": 1.0,
+    "test_weighted_f1": 1.0,
+    "test_samples": 1178,
+    "class_metrics": {
+        "General Civic": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Pothole / Road Damage": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Garbage / Waste": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Streetlight": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Drainage": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Water Leakage / Pipeline": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        },
+        "Sanitation": {
+            "accuracy": 1.0,
+            "f1_score": 1.0
+        }
+    }
+}
