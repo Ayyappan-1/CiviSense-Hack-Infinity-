@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "original_rows": 8700,
+  "rows_after_exact_deduplication": 8152,
+  "similarity_threshold": 0.9,
+  "similarity_groups": 7758,
+  "train_samples": 5799,
+  "validation_samples": 1175,
+  "test_samples": 1178,
+  "test_is_frozen": true,
+  "test_used_for_model_selection": false,
+  "group_leakage_checked": true,
+  "train_validation_group_overlap": 0,
+  "train_test_group_overlap": 0,
+  "validation_test_group_overlap": 0,
+  "row_overlap": 0
+}
